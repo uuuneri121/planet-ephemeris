@@ -1,0 +1,8 @@
+{
+  "Mercury": [
+    { "date": "2027-01-01", "fraction": 0.94, "period": "evening" }
+  ],
+  "Venus": [
+    { "date": "2027-01-03", "fraction": 0.50, "period": "morning" }
+  ]
+}
